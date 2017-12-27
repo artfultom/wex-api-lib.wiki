@@ -1,4 +1,7 @@
 # Public API
+This API provides access to such information as tickers of currency pairs, active orders on different pairs, the latest trades for each pair etc.
+
+[Official documentation](https://wex.com/api/3/docs) [or here](https://wex.nz/api/3/docs)
 ## Info
 This method provides all the information about currently active pairs, such as the maximum number of digits after the decimal point, the minimum price, the maximum price, the minimum transaction size, whether the pair is hidden, the commission for each pair.
 
@@ -39,6 +42,11 @@ Code:
 Equals request:
 
 `GET https://wex.com/api/3/trades/btc_usd`
+
+## Also
+All methods with **execute()** can have additional parameters. For example:
+
+`new WexClient("https://wex.com").publicApi().getDepth("btc_usd").setLimit(1).ignoreInvalid().execute();`
 # Trade API
 ## GetInfo
 Returns information about the user’s current balance, API-key privileges, the number of open orders and Server Time.
