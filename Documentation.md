@@ -17,7 +17,12 @@ This method provides all the information about currently active pairs, such as: 
 
 Code:
 
-`Map<String, Ticker> tickers = new WexClient("https://wex.com").publicApi().getTicker("btc_usd").execute();`
+```
+Map<String, Ticker> tickers = new WexClient("https://wex.com")
+    .publicApi()
+    .getTicker("btc_usd")
+    .execute();
+```
 
 Equals request:
 
@@ -27,7 +32,12 @@ This method provides the information about active orders on the pair.
 
 Code:
 
-`Map<String, Depth> depths = new WexClient("https://wex.com").publicApi().getDepth("btc_usd").execute();`
+```
+Map<String, Depth> depths = new WexClient("https://wex.com")
+    .publicApi()
+    .getDepth("btc_usd")
+    .execute();
+```
 
 Equals request:
 
@@ -37,7 +47,12 @@ This method provides the information about the last trades.
 
 Code:
 
-`Map<String, List<Trade>> tradeMap = new WexClient("https://wex.com").publicApi().getTrade("btc_usd").execute();`
+```
+Map<String, List<Trade>> tradeMap = new WexClient("https://wex.com")
+    .publicApi()
+    .getTrade("btc_usd")
+    .execute();
+```
 
 Equals request:
 
@@ -46,7 +61,14 @@ Equals request:
 ## Also
 All methods with **execute()** can have additional parameters. For example:
 
-`new WexClient("https://wex.com").publicApi().getDepth("btc_usd").setLimit(1).ignoreInvalid().execute();`
+```
+new WexClient("https://wex.com")
+    .publicApi()
+    .getDepth("btc_usd")
+    .setLimit(1)
+    .ignoreInvalid()
+    .execute();
+```
 # Trade API
 ## GetInfo
 Returns information about the user’s current balance, API-key privileges, the number of open orders and Server Time.
