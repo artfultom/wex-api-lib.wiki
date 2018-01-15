@@ -65,8 +65,8 @@ All methods with **execute()** can have additional parameters. For example:
 new WexClient("https://wex.com")
     .publicApi()
     .getDepth("btc_usd")
-    .setLimit(1)
-    .ignoreInvalid()
+    .setLimit(1)        // indicates how many orders should be displayed
+    .ignoreInvalid()    // request has no error for a non-existent pair
     .execute();
 ```
 # Trade API
