@@ -175,13 +175,13 @@ TradeHistory history = new WexClient("https://wex.nz", key, secret)
     .tradeApi()
     .tradeHistory()
     .from(1234)
-    .count(1)
-    .fromId(1234)
-    .endId(1234)
-    .order(SortOrder.DESC)
-    .since(1234)
-    .end(1234)
-    .pair("btc_usd")
+    .count(1)                 
+    .fromId(1234)             
+    .endId(1234)              
+    .order(SortOrder.DESC)    // sorting
+    .since(1234)              // the time to start the display
+    .end(1234)                // the time to end the display
+    .pair("btc_usd")          // pair to be displayed
     .execute();
 ```
 
