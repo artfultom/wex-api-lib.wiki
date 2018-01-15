@@ -72,25 +72,223 @@ new WexClient("https://wex.com")
 # Trade API
 ## GetInfo
 Returns information about the user’s current balance, API-key privileges, the number of open orders and Server Time.
+
+Code:
+
+```
+GetInfo info = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .getInfo();
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## Trade
 The basic method that can be used for creating orders and trading on the exchange.
+
+Code:
+
+```
+Trade trade = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .trade(
+        "btc_usd", 
+        OrderType.BUY, 
+        BigDecimal.valueOf(100.0), 
+        BigDecimal.valueOf(1.0)
+    );
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## ActiveOrders
 Returns the list of your active orders.
+
+Code:
+
+```
+ActiveOrders orders = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .activeOrders("btc_usd");
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## OrderInfo
 Returns the information on particular order.
+
+Code:
+
+```
+OrderInfo info = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .orderInfo(12345);
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## CancelOrder
 This method is used for order cancelation.
+
+Code:
+
+```
+CancelOrder cancel = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .cancelOrder(12345);
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## TradeHistory
 Returns trade history.
+
+Code:
+
+```
+TradeHistory history = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .tradeHistory()
+    .from(1234)
+    .count(1)
+    .fromId(1234)
+    .endId(1234)
+    .order(SortOrder.DESC)
+    .since(1234)
+    .end(1234)
+    .pair("btc_usd")
+    .execute();
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## TransHistory
 Returns the history of transactions.
+
+Code:
+
+```
+TransactionsHistory history = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .transactionsHistory()
+    .from(1234)
+    .count(1)
+    .fromId(1234)
+    .endId(1234)
+    .order(SortOrder.DESC)
+    .since(1234)
+    .end(1234)
+    .execute();
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## CoinDepositAddress
 This method can be used to retrieve the address for depositing crypto-currency.
+
+Code:
+
+```
+CoinDepositAddress address = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .coinDepositAddress(coinName);
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## WithdrawCoin
 The method is designed for cryptocurrency withdrawals.
+
+Code:
+
+```
+WithdrawCoin withdrawCoin = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .withdrawCoin(coinName, amount, address);
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## CreateCoupon
 This method allows you to create Coupons.
+
+Code:
+
+```
+CreateCoupon createCoupon = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .createCoupon(currency, amount, receive);
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 ## RedeemCoupon
 This method is used to redeem coupons.
+
+Code:
+
+```
+RedeemCoupon redeemCoupon = new WexClient("https://wex.nz", key, secret)
+    .tradeApi()
+    .redeemCoupon(coupon);
+```
+
+Equals request:
+
+```
+POST https://wex.nz/tapi
+<<HEADERS>>
+<<BODY>>
+```
 # Push API
 ## 
