@@ -114,8 +114,14 @@ Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=Trade&pair=btc_usd&type=buy&rate=100.0&amount=1.0&nonce=0
+
 ```
 ## ActiveOrders
 Returns the list of your active orders.
@@ -132,8 +138,14 @@ Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=ActiveOrders&pair=btc_usd&nonce=0
+
 ```
 ## OrderInfo
 Returns the information on particular order.
@@ -150,8 +162,14 @@ Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=OrderInfo&order_id=12345&nonce=0
+
 ```
 ## CancelOrder
 This method is used for order cancelation.
@@ -168,8 +186,14 @@ Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=CancelOrder&order_id=12345&nonce=0
+
 ```
 ## TradeHistory
 Returns trade history.
@@ -195,8 +219,14 @@ Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=TradeHistory&from=12345&count=1&from_id=1234&end_id=1234&order=desc&since=1234&end=1234&pair=btc_usd&nonce=0
+
 ```
 ## TransHistory
 Returns the history of transactions.
@@ -221,8 +251,14 @@ Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=TransHistory&from=12345&count=1&from_id=1234&end_id=1234&order=desc&since=1234&end=1234&nonce=0
+
 ```
 ## CoinDepositAddress
 This method can be used to retrieve the address for depositing crypto-currency.
@@ -232,15 +268,21 @@ Code:
 ```
 CoinDepositAddress address = new WexClient("https://wex.nz", key, secret)
     .tradeApi()
-    .coinDepositAddress(coinName);
+    .coinDepositAddress("BTC");
 ```
 
 Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=CoinDepositAddress&coinName=BTC&nonce=0
+
 ```
 ## WithdrawCoin
 The method is designed for cryptocurrency withdrawals.
@@ -250,15 +292,21 @@ Code:
 ```
 WithdrawCoin withdrawCoin = new WexClient("https://wex.nz", key, secret)
     .tradeApi()
-    .withdrawCoin(coinName, amount, address);
+    .withdrawCoin("BTC", 0.1, "QWERTY123456");
 ```
 
 Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=WithdrawCoin&coinName=BTC&amount=0.1&address=QWERTY123456&nonce=0
+
 ```
 ## CreateCoupon
 This method allows you to create Coupons.
@@ -268,15 +316,21 @@ Code:
 ```
 CreateCoupon createCoupon = new WexClient("https://wex.nz", key, secret)
     .tradeApi()
-    .createCoupon(currency, amount, receive);
+    .createCoupon("BTC", 0.1, "user");
 ```
 
 Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=CreateCoupon&currency=BTC&amount=0.1&receiver=user&nonce=0
+
 ```
 ## RedeemCoupon
 This method is used to redeem coupons.
@@ -286,15 +340,21 @@ Code:
 ```
 RedeemCoupon redeemCoupon = new WexClient("https://wex.nz", key, secret)
     .tradeApi()
-    .redeemCoupon(coupon);
+    .redeemCoupon("WEXUSD1234");
 ```
 
 Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=RedeemCoupon&coupon=WEXUSD1234&nonce=0
+
 ```
 # Push API
 ## 
