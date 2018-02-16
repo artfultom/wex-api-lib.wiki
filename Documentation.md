@@ -71,6 +71,19 @@ new WexClient("https://wex.com")
     .execute();
 ```
 # Trade API
+
+To use this API, you need to create an API key.
+
+An API key can be created in your Profile in the API Keys section. After creating an API key you'll receive a key and a secret. API key examples: 46G9R9D6-WJ77XOIP-XH9HH5VQ-A3XN3YOZ-8T1R8I8T.
+
+Note that the Secret can be received only during the first hour after the creation of the Key.
+
+API key information is used for authentication.
+
+Important things:
+* nonce - parameter with incremental numeric value for each request. To reset the nonce value you need to create a new key.
+* Sign — Signature. POST-parameters (nonce=1&param0=val0), signed with a Secret key using HMAC-SHA512.
+
 ## GetInfo
 Returns information about the user’s current balance, API-key privileges, the number of open orders and Server Time.
 
