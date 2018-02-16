@@ -92,7 +92,6 @@ HEADERS:
 
 BODY:
     method=getInfo&nonce=0
-
 ```
 ## Trade
 The basic method that can be used for creating orders and trading on the exchange.
@@ -121,7 +120,6 @@ HEADERS:
 
 BODY:
     method=Trade&pair=btc_usd&type=buy&rate=100.0&amount=1.0&nonce=0
-
 ```
 ## ActiveOrders
 Returns the list of your active orders.
@@ -145,7 +143,6 @@ HEADERS:
 
 BODY:
     method=ActiveOrders&pair=btc_usd&nonce=0
-
 ```
 ## OrderInfo
 Returns the information on particular order.
@@ -169,7 +166,6 @@ HEADERS:
 
 BODY:
     method=OrderInfo&order_id=12345&nonce=0
-
 ```
 ## CancelOrder
 This method is used for order cancelation.
@@ -193,7 +189,6 @@ HEADERS:
 
 BODY:
     method=CancelOrder&order_id=12345&nonce=0
-
 ```
 ## TradeHistory
 Returns trade history.
@@ -226,7 +221,6 @@ HEADERS:
 
 BODY:
     method=TradeHistory&from=12345&count=1&from_id=1234&end_id=1234&order=desc&since=1234&end=1234&pair=btc_usd&nonce=0
-
 ```
 ## TransHistory
 Returns the history of transactions.
@@ -258,7 +252,6 @@ HEADERS:
 
 BODY:
     method=TransHistory&from=12345&count=1&from_id=1234&end_id=1234&order=desc&since=1234&end=1234&nonce=0
-
 ```
 ## CoinDepositAddress
 This method can be used to retrieve the address for depositing crypto-currency.
@@ -282,7 +275,6 @@ HEADERS:
 
 BODY:
     method=CoinDepositAddress&coinName=BTC&nonce=0
-
 ```
 ## WithdrawCoin
 The method is designed for cryptocurrency withdrawals.
@@ -306,7 +298,6 @@ HEADERS:
 
 BODY:
     method=WithdrawCoin&coinName=BTC&amount=0.1&address=QWERTY123456&nonce=0
-
 ```
 ## CreateCoupon
 This method allows you to create Coupons.
@@ -330,7 +321,6 @@ HEADERS:
 
 BODY:
     method=CreateCoupon&currency=BTC&amount=0.1&receiver=user&nonce=0
-
 ```
 ## RedeemCoupon
 This method is used to redeem coupons.
@@ -354,7 +344,6 @@ HEADERS:
 
 BODY:
     method=RedeemCoupon&coupon=WEXUSD1234&nonce=0
-
 ```
 # Push API
 ## 
