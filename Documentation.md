@@ -85,8 +85,14 @@ Equals request:
 
 ```
 POST https://wex.nz/tapi
-<<HEADERS>>
-<<BODY>>
+
+HEADERS:
+    Key  -> <API-key from account>
+    Sign -> <From all parameters from request's body and secret-key from account>
+
+BODY:
+    method=getInfo&nonce=0
+
 ```
 ## Trade
 The basic method that can be used for creating orders and trading on the exchange.
