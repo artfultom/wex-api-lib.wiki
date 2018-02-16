@@ -81,8 +81,8 @@ Note that the Secret can be received only during the first hour after the creati
 API key information is used for authentication.
 
 Important things:
-* nonce - parameter with incremental numeric value for each request. To reset the nonce value you need to create a new key.
-* Sign — Signature. POST-parameters (`nonce=1&param0=val0`), signed with a Secret key using HMAC-SHA512.
+* **nonce** - parameter with incremental numeric value for each request. To reset the **nonce** value you need to create a new key.
+* **Sign** — Signature. POST-parameters (`nonce=1&param0=val0`), signed with a Secret key using HMAC-SHA512.
 
 ## GetInfo
 Returns information about the user’s current balance, API-key privileges, the number of open orders and Server Time.
