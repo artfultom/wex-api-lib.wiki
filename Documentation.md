@@ -347,4 +347,17 @@ BODY:
     method=RedeemCoupon&coupon=WEXUSD1234&nonce=0
 ```
 # Push API
-## 
+
+This API uses [Pusher](https://pusher.com/docs) service.
+
+Application key - ee987526a24ba107824c
+
+Remember to set cluster - eu.
+
+## Depth
+
+<TODO>
+
+## Trades
+
+<TODO>
