@@ -350,14 +350,10 @@ BODY:
 
 This API uses [Pusher](https://pusher.com/docs) service.
 
-Application key - ee987526a24ba107824c
+Application key - `ee987526a24ba107824c`.
 
-Remember to set cluster - eu.
+Remember to set cluster - `eu`.
 
 ## Depth
 
-<TODO>
-
 ## Trades
-
-<TODO>
