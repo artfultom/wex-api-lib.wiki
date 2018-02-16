@@ -90,7 +90,7 @@ Returns information about the user’s current balance, API-key privileges, the 
 Code:
 
 ```
-GetInfo info = new WexClient("https://wex.nz", key, secret)
+GetInfo info = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .getInfo();
 ```
@@ -98,7 +98,7 @@ GetInfo info = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -113,7 +113,7 @@ The basic method that can be used for creating orders and trading on the exchang
 Code:
 
 ```
-Trade trade = new WexClient("https://wex.nz", key, secret)
+Trade trade = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .trade(
         "btc_usd", 
@@ -126,7 +126,7 @@ Trade trade = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -141,7 +141,7 @@ Returns the list of your active orders.
 Code:
 
 ```
-ActiveOrders orders = new WexClient("https://wex.nz", key, secret)
+ActiveOrders orders = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .activeOrders("btc_usd");
 ```
@@ -149,7 +149,7 @@ ActiveOrders orders = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -164,7 +164,7 @@ Returns the information on particular order.
 Code:
 
 ```
-OrderInfo info = new WexClient("https://wex.nz", key, secret)
+OrderInfo info = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .orderInfo(12345);
 ```
@@ -172,7 +172,7 @@ OrderInfo info = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -187,7 +187,7 @@ This method is used for order cancelation.
 Code:
 
 ```
-CancelOrder cancel = new WexClient("https://wex.nz", key, secret)
+CancelOrder cancel = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .cancelOrder(12345);
 ```
@@ -195,7 +195,7 @@ CancelOrder cancel = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -210,7 +210,7 @@ Returns trade history.
 Code:
 
 ```
-TradeHistory history = new WexClient("https://wex.nz", key, secret)
+TradeHistory history = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .tradeHistory()
     .from(1234)
@@ -227,7 +227,7 @@ TradeHistory history = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -242,7 +242,7 @@ Returns the history of transactions.
 Code:
 
 ```
-TransactionsHistory history = new WexClient("https://wex.nz", key, secret)
+TransactionsHistory history = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .transactionsHistory()
     .from(1234)
@@ -258,7 +258,7 @@ TransactionsHistory history = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -273,7 +273,7 @@ This method can be used to retrieve the address for depositing crypto-currency.
 Code:
 
 ```
-CoinDepositAddress address = new WexClient("https://wex.nz", key, secret)
+CoinDepositAddress address = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .coinDepositAddress("BTC");
 ```
@@ -281,7 +281,7 @@ CoinDepositAddress address = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -296,7 +296,7 @@ The method is designed for cryptocurrency withdrawals.
 Code:
 
 ```
-WithdrawCoin withdrawCoin = new WexClient("https://wex.nz", key, secret)
+WithdrawCoin withdrawCoin = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .withdrawCoin("BTC", 0.1, "QWERTY123456");
 ```
@@ -304,7 +304,7 @@ WithdrawCoin withdrawCoin = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -319,7 +319,7 @@ This method allows you to create Coupons.
 Code:
 
 ```
-CreateCoupon createCoupon = new WexClient("https://wex.nz", key, secret)
+CreateCoupon createCoupon = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .createCoupon("BTC", 0.1, "user");
 ```
@@ -327,7 +327,7 @@ CreateCoupon createCoupon = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
@@ -342,7 +342,7 @@ This method is used to redeem coupons.
 Code:
 
 ```
-RedeemCoupon redeemCoupon = new WexClient("https://wex.nz", key, secret)
+RedeemCoupon redeemCoupon = new WexClient("https://wex.com", key, secret)
     .tradeApi()
     .redeemCoupon("WEXUSD1234");
 ```
@@ -350,7 +350,7 @@ RedeemCoupon redeemCoupon = new WexClient("https://wex.nz", key, secret)
 Equals request:
 
 ```
-POST https://wex.nz/tapi
+POST https://wex.com/tapi
 
 HEADERS:
     Key  -> <API-key from account>
