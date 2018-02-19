@@ -381,8 +381,6 @@ client.pushApi().subscribeToDepth("btc_usd", pushDepth -> {
 
 This channel provides the information about new trades.
 
-The format of channel is `<pair_name>.trades`. For example `btc_usd.trades`. Action is `trades`.
-
 Code:
 
 ```
