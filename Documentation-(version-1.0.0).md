@@ -1,0 +1,1 @@
+**You shouldn't use a version 1.0.0. It's deprecated!**
