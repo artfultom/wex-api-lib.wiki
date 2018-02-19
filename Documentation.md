@@ -369,4 +369,26 @@ Remember to set cluster - `eu`.
 
 ## Depth
 
+This channel provides the information about changes of active orders.
+
+Code:
+
+```
+new WexClient("https://wex.com", key, secret).pushApi().subscribeToDepth("btc_usd", pushDepth -> {
+    // do something
+});
+```
+
 ## Trades
+
+This channel provides the information about new trades.
+
+The format of channel is `<pair_name>.trades`. For example `btc_usd.trades`. Action is `trades`.
+
+Code:
+
+```
+new WexClient("https://wex.com", key, secret).pushApi().subscribeToTrade("btc_usd", pushTrades -> {
+    // do something
+});
+```
