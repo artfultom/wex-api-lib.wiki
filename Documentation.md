@@ -363,10 +363,6 @@ BODY:
 
 This API uses [Pusher](https://pusher.com/docs) service.
 
-Application key - `ee987526a24ba107824c`.
-
-Remember to set cluster - `eu`.
-
 ## Depth
 
 This channel provides the information about changes of active orders.
