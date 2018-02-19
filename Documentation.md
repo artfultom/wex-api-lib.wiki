@@ -1,5 +1,5 @@
 # Public API
-This API provides access to such information as tickers of currency pairs, active orders on different pairs, the latest trades for each pair etc.
+This API provides access to such information as tickers of currency pairs, active orders on different pairs, the latest trades for each pair etc. The library uses 3th version of Public API.
 
 There are three parts of API: public, trade and push. Official documentation [Public](https://wex.com/api/3/docs), [Trade](https://wex.com/tapi/docs), [Push](https://wex.com/pushAPI/docs) or [Public](https://wex.nz/api/3/docs), [Trade](https://wex.nz/tapi/docs), [Push](https://wex.nz/pushAPI/docs).
 
