@@ -1,3 +1,14 @@
+You should use `check()` after creation new WexClient's instance. Code:
+```
+WexClient client = new WexClient("https://wex.com");
+
+try {
+    client.check();
+} catch (IOException e) {
+    // something wrong! it can be an incorrect url or something simular
+}
+```
+
 # Public API
 This API provides access to such information as tickers of currency pairs, active orders on different pairs, the latest trades for each pair etc. The library uses 3th version of Public API.
 
