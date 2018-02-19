@@ -374,7 +374,9 @@ This channel provides the information about changes of active orders.
 Code:
 
 ```
-new WexClient("https://wex.com", key, secret).pushApi().subscribeToDepth("btc_usd", pushDepth -> {
+WexClient client = new WexClient("https://wex.com", key, secret);
+
+client.pushApi().subscribeToDepth("btc_usd", pushDepth -> {
     // do something
 });
 ```
@@ -388,7 +390,9 @@ The format of channel is `<pair_name>.trades`. For example `btc_usd.trades`. Act
 Code:
 
 ```
-new WexClient("https://wex.com", key, secret).pushApi().subscribeToTrade("btc_usd", pushTrades -> {
+WexClient client = new WexClient("https://wex.com", key, secret);
+
+client.pushApi().subscribeToTrade("btc_usd", pushTrades -> {
     // do something
 });
 ```
