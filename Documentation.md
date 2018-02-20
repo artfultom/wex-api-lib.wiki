@@ -81,6 +81,9 @@ new WexClient("https://wex.com")
     .ignoreInvalid()    // request has no error for a non-existent pair
     .execute();
 ```
+
+The maximum allowable value of `setLimit()` is 5000.
+
 # Trade API
 
 To use this API, you need to create an API key.
