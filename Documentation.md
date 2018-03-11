@@ -25,7 +25,7 @@ Equals request:
 
 `GET https://wex.com/api/3/info`
 ## Ticker
-This method provides all the information about currently active pairs, such as: the maximum price, the minimum price, average price, trade volume, trade volume in currency, the last trade, Buy and Sell price.
+This method provides all the information about currently active pairs, such as: the maximum price, the minimum price, average price, trade volume, trade volume in currency, the last trade, Buy and Sell price. All information is provided over the past 24 hours.
 
 Code:
 
